@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        .hero {
+            display: flex;
+            align-items: center;
+        }
+
+        .custom-link {
+            position: relative;
+            color: #bbb;
+            transition: color 0.3s ease;
+        }
+
+        .custom-link:hover {
+            color: #fff;
+        }
+
+        .custom-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -2px;
+            width: 0;
+            height: 2px;
+            background: white;
+            transition: width 0.3s ease;
+        }
+
+        .custom-link:hover::after {
+            width: 100%;
+        }
+        .btn-custom{
+            background-color: #374151;
+            color: aliceblue;
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 12px 30px rgba(0, 123, 255, 0.3);
+        }
+
+        .logos {
+            width: 80px;
+            height: 80px;
+        }
+
+        .wave {
+            display: inline-block;
+            animation: wave-animation 1.5s infinite;
+            transform-origin: 70% 70%;
+        }
+
+        @keyframes wave-animation {
+            0% {transform: rotate(0deg);}
+            15% {transform: rotate(14deg);}
+            30% {transform: rotate(-8deg);}
+            40% {transform: rotate(14deg);}
+            50% {transform: rotate(-4deg);}
+            60% {transform: rotate(10deg);}
+            70% {transform: rotate(0deg);}
+            100% {transform: rotate(0deg);}
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        .image-frame {
+            position: relative;
+            display: inline-block;
+        }
+
+        .image-frame img {
+            width: 250px;
+            border-radius: 10px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .frame-box {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 100%;
+            height: 100%;
+            border: 15px solid #455a64;
+            z-index: 1;
+        }
+
+
+        .exp-card {
+            background-color: #1e2a38;
+            color: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin: auto;
+
+        }
+
+        .exp-logo {
+
+            color: #14a800;
+            font-weight: bold;
+            font-size: 25px;
+        }
+
+        .exp-title {
+            opacity: 0.8;
+            font-weight: 600;
+
+        }
+
+        .exp-date {
+            text-align: right;
+            font-weight: lighter;
+            opacity: 0.8;
+        }
+
+        .img-card {
+            max-width: 900px;
+            margin: auto;
+
+        }
+
+
+        .testimonial-card {
+            background-color: #1a2a3a;
+            color: #fff;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .testimonial-card img {
+            height: 60px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            background: #fff;
+            padding: 10px;
+        }
+
+        .testimonial-text {
+            text-align: start;
+            width: 250px;
+            font-weight: lighter;
+        }
+        .Ani:hover {
+            transform: translateY(5px) scale(1.02);
+            box-shadow: 0 12px 7px rgba(0, 123, 255, 0.3);
+        }
+    </style>
+
+</head>
+
+<body class="bg-black text-light">
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-light" href="#">AH</a>
+            <button class=" btn navbar-toggler bg-light" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link text-light  custom-link " href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-light  custom-link " href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link text-light ps-3 custom-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link text-light ps-3 custom-link" href="#work">Work</a></li>
+                    <li class="nav-item"><a class="nav-link text-light ps-3 custom-link" href="#portfolio">Testimonials</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-light ps-3 custom-link" href="#contact">Contact</a></li>
+                    <img src="Icon.png" alt="icon" class="img-fluid text-light ps-4">
+                    <li class="nav-item text-light ps-3">
+                        <button href="#contact" type="btn" class=" btn btn-custom  btn-light">Download CV</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container hero " style="padding-top:270px;" id="home" >
+        <div class="row ">
+            <div class="d-flex flex-lg-row flex-column flex-column-reverse">
+                <div class="col-md-8 mt-5 pt-5">
+                    <h1 class="pt-3">Hi, I’m Ali Hassan <span class="wave"> 👋</span></h1>
+                    <h5 class="text-secondary pt-5">Front-end Developer / UI Designer</h5>
+                    <p>I'm a full stack developer (React.js & Node.js) with a focus on creating (and occasionally
+                        designing) exceptional digital experiences that are fast, accessible, visually appealing, and
+                        responsive. Even though I have been creating web applications for over 7 years, I still love it
+                        as if it was something new.</p>
+                    <p class=""> <img src="Icon 2.png" alt="Profile Picture" class="img-fluid"> Sahiwal, Pakistan</p>
+                    <p class=""> <img src="Icon 1.png" alt="Profile Picture" class="img-fluid"> Available for new
+                        projects</p>
+                    <p>
+                        <img src="Icon Button 3.png" alt="Profile Picture" class="img-fluid">
+                        <img src="Icon Button 1.png" alt="Profile Picture" class="img-fluid">
+                        <img src="Icon Button.png" alt="Profile Picture" class="img-fluid">
+                    </p>
+                </div>
+
+
+                <div class="col-md-4  hero-img ps-5 text-center ">
+
+                    <div class="container text-center ">
+                        <div class="image-frame">
+                            <img src="Pic.png" alt="Profile Picture" class="img-fluid">
+                            <div class="frame-box"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <div class="container-fluid pt-5" style="background-color:#111827;">
+            <div class="text-center">
+                <button type="btn" class="btn btn-custom  btn-light ">About me</button>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="container text-center pt-5">
+                        <div class="image-frame">
+                            <img src="My-img.jpg" alt="Profile Picture" class="img-fluid">
+                            <div class="frame-box"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="pt-5">Curious about me? Here you have it:</h2>
+                    <p class="fw-light">I'm a passionate, self-proclaimed designer who specializes in full stack
+                        development (React.js & Node.js). I am very enthusiastic about bringing the technical and visual
+                        aspects of digital products to life. User experience, pixel perfect design, and writing clear,
+                        readable, highly performant code matters to me.</p>
+                    <p class="fw-light">I began my journey as a web developer in 2015, and since then, I've continued to
+                        grow and evolve as a developer, taking on new challenges and learning the latest technologies
+                        along the way. Now, in my early thirties, 7 years after starting my web development journey, I'm
+                        building cutting-edge web applications using modern technologies such as Next.js, TypeScript,
+                        Nestjs, Tailwindcss, Supabase and much more.</p>
+                    <p class="fw-light">I am very much a progressive thinker and enjoy working on products end to end,
+                        from ideation all the way to development.</p>
+                    <p class="fw-light">When I'm not in full-on developer mode, you can find me hovering around on
+                        twitter or on indie hacker, witnessing the journey of early startups or enjoying some free time.
+                        You can follow me on Twitter where I share tech-related bites and build in public, or you can
+                        follow me on GitHub.</p>
+                    <p class="fw-light">One last thing, I'm available for freelance work, so feel free to reach out and
+                        say hello! I promise I don't bite 😉</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="text-center pt-5">
+            <button type="btn" class="btn btn-custom btn-light ">Skills</button>
+        </div>
+        <h5 class="text-center pt-4">
+            The skills, tools and technologies I am really good at:
+        </h5>
+        <div class="">
+            <div class=" text-center d-flex justify-content-center mt-5 gap-5 ">
+
+                <div>
+                    <img src="html-5.png" alt="Profile Picture" class=" logos img-fluid ">
+                    <p class="">Html</p>
+                </div>
+                <div> <img src="css-3.png" alt="Profile Picture" class="logos img-fluid ">
+                    <p class="">Css</p>
+                </div>
+                <div> <img src="Tech 2.png" alt="Profile Picture" class="logos img-fluid">
+                    <p class="">Bootstrap</p>
+                </div>
+                <img src="Tech 1.png" alt="Profile Picture" class="img-fluid">
+
+            </div>
+            <div class=" text-center d-flex justify-content-center my-5 gap-5 ">
+                <img src="Tech 3.png" alt="Profile Picture" class="img-fluid ">
+                <img src="Tech 4.png" alt="Profile Picture" class="img-fluid ">
+                <img src="Tech 5.png" alt="Profile Picture" class="img-fluid ">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container py-5 " style="background-color:#111827;">
+            <div class="text-center pb-3">
+                <button type="btn" class="btn btn-custom  btn-light ">Experience</button>
+            </div>
+            <h4 class="text-center pb-5">Here is a quick summary of my most recent experiences:</h4>
+            <div class="row d-flex justify-content-center">
+                <div class="col-lg-6 col-md-10 col-sm-auto">
+                    <!-- card -->
+                    <div>
+                        <div class="Ani exp-card">
+                            <div class="d-flex flex-row ">
+                                <div class="col-lg-3 col-md-3 col-sm-4">
+                                    <div class="exp-logo">upwork</div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-4 exp-title">
+                                    <div>Sr. Frontend Developer</div>
+                                    <ul>
+                                        <li class="fw-light">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                        </li>
+                                        <li class="fw-light">U pretium arcu et massa semper, id fringilla leo semper.
+                                        </li>
+                                        <li class="fw-light">Sed quis justo ac magna fermentum iaculis.</li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-3 col-md-3 col-sm-4">
+                                    <div class="exp-date">Nov 2021 - Present</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="Ani pt-5">
+                        <div class="exp-card">
+                            <div class="d-flex flex-row">
+                                <div class="col-lg-3 col-md-3 col-sm-4">
+                                    <div class=" exp-logo">upwork</div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-4 exp-title ">
+                                    <div>Team Lead</div>
+                                    <ul>
+                                        <li class="fw-light">Sed quis justo ac magna.</li>
+                                        <li class="fw-light">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                        </li>
+                                        <li class="fw-light">Sed quis justo ac magna.</li>
+                                        <li class="fw-light">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                        </li>
+
+                                    </ul>
+                                </div>
+                                <div class="col-lg-3 col-md-3 col-sm-4">
+                                    <div class="exp-date">Jul 2017 - Oct 2021</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="Ani pt-5">
+                        <div class="exp-card">
+                            <div class="d-flex flex-row">
+                                <div class="col-3">
+                                    <div class="exp-logo">upwork</div>
+                                </div>
+                                <div class="col-6 exp-title">
+                                    <div>Full Stack Developer</div>
+                                    <ul>
+                                        <li class="fw-light">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                    </ul>
+                                </div>
+                                <div class="col-3">
+                                    <div class="exp-date">Dec 2015 - May 2017</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section>
+        <div class="text-center pt-5 " id="work">
+            <button type="btn" class="btn btn-custom  btn-light rounded-4">Work</button>
+        </div>
+        <h5 class="text-center pt-4">
+            Some of the noteworthy projects I have built:
+        </h5>
+        <div class="card img-card mt-5" style=" background-color: #1e2a38;">
+            <div class="row g-0">
+                <div class="col-md-4" style=" background-color: #374151;">
+                    <img src="Picture.png" class="img-fluid rounded-start  p-3" alt="">
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body text-light">
+                        <h5 class="card-title">Fiskil</h5>
+                        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas nec urna
+                            ac tellus volutpat viverra. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
+                            posuere cubilia curae.</p>
+                        <div class="">
+                            <button type="button" class="btn btn-md text-light rounded-5 w-25 m-2"
+                                style="background-color: #374151;">Html</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Css</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Bootstrap</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Java script</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Figma</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Git</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="card img-card mt-5" style=" background-color: #1e2a38;">
+            <div class="row g-0 d-flex flex-row">
+                <div class="col-md-8">
+                    <div class="card-body text-light">
+                        <h5 class="card-title">Fiskil</h5>
+                        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas nec urna
+                            ac tellus volutpat viverra. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
+                            posuere cubilia curae.</p>
+                        <div class="">
+                            <button type="button" class="btn btn-md text-light rounded-5 w-25 m-2"
+                                style="background-color: #374151;">Html</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Css</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Bootstrap</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Java script</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Figma</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Git</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" style=" background-color: #374151;">
+                    <img src="Picture.png" class="img-fluid rounded-start  p-3" alt="">
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="card img-card my-5" style=" background-color: #1e2a38;">
+            <div class="row g-0">
+                <div class="col-md-4" style=" background-color: #374151;">
+                    <img src="Picture.png" class="img-fluid rounded-start  p-3" alt="">
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body text-light">
+                        <h5 class="card-title">Fiskil</h5>
+                        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas nec urna
+                            ac tellus volutpat viverra. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
+                            posuere cubilia curae.</p>
+                        <div class="">
+                            <button type="button" class="btn btn-md text-light rounded-5 w-25 m-2"
+                                style="background-color: #374151;">Html</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Css</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Bootstrap</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Java script</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Figma</button>
+                            <button type="button" class="btn btn-md text-light rounded-5  w-25 m-2"
+                                style="background-color: #374151;">Git</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="bg-dark" id="portfolio">
+        <div class="container py-5">
+            <div class="text-center m-3">
+                <button type="btn" class="btn btn-custom  btn-light rounded-4 ">Testimonials</button>
+            </div>
+            <h5 class="text-center mb-4">Nice things people have said about me:</h5>
+            <div class="row g-4 justify-content-center">
+
+                <!-- Card 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="testimonial-card">
+                        <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="user">
+                        <p class="testimonial-text">
+                            “Job well done ! I am really impressed . He is very very good at what he does :) I would
+                            recommend Sagar and will rehire to you in the future for Frontend development .”
+                        </p>
+                        <div class="testimonial-name fs-5">John Doe</div>
+                        <div class="testimonial-role fw-lighter"> Founder - xyz.com</div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="testimonial-card">
+                        <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="user">
+                        <p class="testimonial-text">
+                            “Great guy , highly recommended for any COMPLEX front-end development jobs ! His skills are
+                            top-notch and he will be an amazing addition to any team for this work.”
+                        </p>
+                        <div class="testimonial-name  fs-5">John Doe</div>
+                        <div class="testimonial-role fw-lighter">Founder - abc.com</div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="testimonial-card">
+                        <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="user">
+                        <p class="testimonial-text">
+                            “Sagar was extremely easy to work and he truly cares about the project
+                            being a success. Sagar has a high level of knowledge and was able to work on my MERN stack
+                            application.”
+                        </p>
+                        <div class="testimonial-name fs-5">John Doe</div>
+                        <div class="testimonial-role fw-lighter">Freelancer</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class=" text-center  m-5 pt-5" id="contact">
+        <button type="btn" class="btn btn-custom  btn-light rounded-4 ">Get in touch</button>
+        <p class="fs-5 fw-light pt-3">What’s next? Feel free to reach out to me if you're looking for<br> a developer,
+            have a query, or simply
+            want to connect.</p>
+    </div>
+    <div class="d-flex text-center justify-content-center">
+        <img src="Icon 4.png" alt="Profile Picture" class="img-fluid px-4">
+        <h2>ali.xdev77@gmail.com</h2>
+        <img src="Icon Button 4.png" alt="Profile Picture" class="img-fluid px-4">
+    </div>
+    <div class="d-flex text-center justify-content-center p-5">
+        <img src="Icon 3.png" alt="Profile Picture" class="img-fluid px-4">
+        <h2>+92 3274686432</h2>
+        <img src="Icon Button 4.png" alt="Profile Picture" class="img-fluid px-4">
+    </div>
+    <div class="text-center">
+        <p>You may also find me on these platforms!</p>
+        <p>
+            <img src="Icon Button 3.png" alt="Profile Picture" class="img-fluid">
+            <img src="Icon Button 1.png" alt="Profile Picture" class="img-fluid">
+            <img src="Icon Button.png" alt="Profile Picture" class="img-fluid">
+        </p>
+    </div>
+
+    <div class="container-fluid text-center bg-dark py-3">
+        <p><img src="Icon 5.png" alt="Profile Picture" class="img-fluid px-4">2023 | Designed and coded with ❤️️ by Ali
+            Hassan</p>
+    </div>
+
+
+</html>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
